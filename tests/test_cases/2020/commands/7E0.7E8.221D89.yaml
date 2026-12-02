@@ -1,8 +1,23 @@
 command_id: 7E0.7E8.221D89
 test_cases:
 - expected_values:
+    WRANGLER_FUEL_RAIL_P_TGT: 8.192
+  response: 7E805621D892000
+- expected_values:
+    WRANGLER_FUEL_RAIL_P_TGT: 8.486
+  response: 7E805621D892126
+- expected_values:
     WRANGLER_FUEL_RAIL_P_TGT: 8.531
   response: 7E805621D892153
+- expected_values:
+    WRANGLER_FUEL_RAIL_P_TGT: 8.554
+  response: 7E805621D89216A
+- expected_values:
+    WRANGLER_FUEL_RAIL_P_TGT: 8.569
+  response: 7E805621D892179
+- expected_values:
+    WRANGLER_FUEL_RAIL_P_TGT: 8.6
+  response: 7E805621D892198
 - expected_values:
     WRANGLER_FUEL_RAIL_P_TGT: 8.674
   response: 7E805621D8921E2

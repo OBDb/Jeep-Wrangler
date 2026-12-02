@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.220227
 test_cases:
 - expected_values:
+    WRANGLER_FLI_INPUT: 54.5098
+  response: 7E8046202278B
+- expected_values:
     WRANGLER_FLI_INPUT: 54.90196
   response: 7E8046202278C

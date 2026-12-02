@@ -4,5 +4,17 @@ test_cases:
     WRANGLER_FUEL_RAIL_P_06F3: 8.208
   response: 7E8056206F32010
 - expected_values:
+    WRANGLER_FUEL_RAIL_P_06F3: 8.47
+  response: 7E8056206F32116
+- expected_values:
     WRANGLER_FUEL_RAIL_P_06F3: 8.508
   response: 7E8056206F3213C
+- expected_values:
+    WRANGLER_FUEL_RAIL_P_06F3: 8.509
+  response: 7E8056206F3213D
+- expected_values:
+    WRANGLER_FUEL_RAIL_P_06F3: 8.546
+  response: 7E8056206F32162
+- expected_values:
+    WRANGLER_FUEL_RAIL_P_06F3: 8.809
+  response: 7E8056206F32269

@@ -1,5 +1,14 @@
 command_id: 7E0.7E8.22022A
 test_cases:
 - expected_values:
+    WRANGLER_EOP: 8.12
+  response: 7E80462022A0E
+- expected_values:
+    WRANGLER_EOP: 17.98
+  response: 7E80462022A1F
+- expected_values:
+    WRANGLER_EOP: 18.56
+  response: 7E80462022A20
+- expected_values:
     WRANGLER_EOP: 19.14
   response: 7E80462022A21

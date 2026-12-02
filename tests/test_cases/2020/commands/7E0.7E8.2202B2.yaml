@@ -1,8 +1,23 @@
 command_id: 7E0.7E8.2202B2
 test_cases:
 - expected_values:
+    WRANGLER_REQUIRED_FUEL_CHG_1: 6.90625
+  response: 7E8056202B201BA
+- expected_values:
     WRANGLER_REQUIRED_FUEL_CHG_1: 7.07812
   response: 7E8056202B201C5
+- expected_values:
+    WRANGLER_REQUIRED_FUEL_CHG_1: 7.34375
+  response: 7E8056202B201D6
+- expected_values:
+    WRANGLER_REQUIRED_FUEL_CHG_1: 7.39062
+  response: 7E8056202B201D9
+- expected_values:
+    WRANGLER_REQUIRED_FUEL_CHG_1: 7.42188
+  response: 7E8056202B201DB
+- expected_values:
+    WRANGLER_REQUIRED_FUEL_CHG_1: 7.46875
+  response: 7E8056202B201DE
 - expected_values:
     WRANGLER_REQUIRED_FUEL_CHG_1: 7.59375
   response: 7E8056202B201E6

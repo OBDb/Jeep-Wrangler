@@ -1,8 +1,23 @@
 command_id: 7E0.7E8.2201A9
 test_cases:
 - expected_values:
+    WRANGLER_KNOCK_SENS_1: 0.16114
+  response: 7E8056201A90840
+- expected_values:
+    WRANGLER_KNOCK_SENS_1: 0.24414
+  response: 7E8056201A90C80
+- expected_values:
+    WRANGLER_KNOCK_SENS_1: 0.24903
+  response: 7E8056201A90CC0
+- expected_values:
     WRANGLER_KNOCK_SENS_1: 0.25879
   response: 7E8056201A90D40
 - expected_values:
+    WRANGLER_KNOCK_SENS_1: 0.26368
+  response: 7E8056201A90D80
+- expected_values:
     WRANGLER_KNOCK_SENS_1: 0.28321
   response: 7E8056201A90E80
+- expected_values:
+    WRANGLER_KNOCK_SENS_1: 0.30274
+  response: 7E8056201A90F80

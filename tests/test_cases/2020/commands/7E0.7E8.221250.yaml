@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     WRANGLER_CHG_AIR_T: 104.2
   response: '7E80462125068'
+- expected_values:
+    WRANGLER_CHG_AIR_T: 106
+  response: '7E80462125069'
+- expected_values:
+    WRANGLER_CHG_AIR_T: 107.8
+  response: 7E8046212506A
+- expected_values:
+    WRANGLER_CHG_AIR_T: 109.6
+  response: 7E8046212506B
+- expected_values:
+    WRANGLER_CHG_AIR_T: 111.4
+  response: 7E8046212506C

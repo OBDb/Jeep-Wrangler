@@ -1,8 +1,23 @@
 command_id: 7E0.7E8.220237
 test_cases:
 - expected_values:
+    WRANGLER_INJ_WIDTH_CYL_4: 0.631
+  response: '7E80762023700000277'
+- expected_values:
     WRANGLER_INJ_WIDTH_CYL_4: 0.637
   response: 7E8076202370000027D
 - expected_values:
     WRANGLER_INJ_WIDTH_CYL_4: 0.643
   response: '7E80762023700000283'
+- expected_values:
+    WRANGLER_INJ_WIDTH_CYL_4: 0.653
+  response: 7E8076202370000028D
+- expected_values:
+    WRANGLER_INJ_WIDTH_CYL_4: 0.655
+  response: 7E8076202370000028F
+- expected_values:
+    WRANGLER_INJ_WIDTH_CYL_4: 0.657
+  response: '7E80762023700000291'
+- expected_values:
+    WRANGLER_INJ_WIDTH_CYL_4: 2.149
+  response: '7E80762023700000865'

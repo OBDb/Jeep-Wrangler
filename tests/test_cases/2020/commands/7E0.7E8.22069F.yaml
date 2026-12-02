@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     WRANGLER_VARIABLE_VLV_TIM_OIL_T: 82
   response: 7E80462069F92
+- expected_values:
+    WRANGLER_VARIABLE_VLV_TIM_OIL_T: 83
+  response: 7E80462069F93
+- expected_values:
+    WRANGLER_VARIABLE_VLV_TIM_OIL_T: 84
+  response: 7E80462069F94
+- expected_values:
+    WRANGLER_VARIABLE_VLV_TIM_OIL_T: 85
+  response: 7E80462069F95
+- expected_values:
+    WRANGLER_VARIABLE_VLV_TIM_OIL_T: 86
+  response: 7E80462069F96

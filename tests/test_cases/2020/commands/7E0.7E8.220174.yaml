@@ -6,3 +6,12 @@ test_cases:
 - expected_values:
     WRANGLER_MAP: 36
   response: 7E80562017400B4
+- expected_values:
+    WRANGLER_MAP: 36.2
+  response: 7E80562017400B5
+- expected_values:
+    WRANGLER_MAP: 36.8
+  response: 7E80562017400B8
+- expected_values:
+    WRANGLER_MAP: 39.8
+  response: 7E80562017400C7

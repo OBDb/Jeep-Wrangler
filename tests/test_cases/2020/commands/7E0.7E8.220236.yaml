@@ -4,5 +4,17 @@ test_cases:
     WRANGLER_INJ_WIDTH_CYL_3: 0.645
   response: '7E80762023600000285'
 - expected_values:
+    WRANGLER_INJ_WIDTH_CYL_3: 0.651
+  response: 7E8076202360000028B
+- expected_values:
+    WRANGLER_INJ_WIDTH_CYL_3: 0.656
+  response: '7E80762023600000290'
+- expected_values:
+    WRANGLER_INJ_WIDTH_CYL_3: 0.659
+  response: '7E80762023600000293'
+- expected_values:
     WRANGLER_INJ_WIDTH_CYL_3: 0.665
   response: '7E80762023600000299'
+- expected_values:
+    WRANGLER_INJ_WIDTH_CYL_3: 2.149
+  response: '7E80762023600000865'
