@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.220329
 test_cases:
 - expected_values:
+    WRANGLER_AC_HIGH_SIDE_P: 630
+  response: 7E8046203292D
+- expected_values:
     WRANGLER_AC_HIGH_SIDE_P: 742
   response: '7E80462032935'
 - expected_values:

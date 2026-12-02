@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     WRANGLER_DPF_REGENS_18E7: 1347
   response: 7E8056218E70543
+- expected_values:
+    WRANGLER_DPF_REGENS_18E7: 1348
+  response: 7E8056218E70544

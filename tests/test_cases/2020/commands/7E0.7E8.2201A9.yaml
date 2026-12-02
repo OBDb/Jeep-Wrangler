@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2201A9
 test_cases:
 - expected_values:
+    WRANGLER_KNOCK_SENS_1: 0.1416
+  response: 7E8056201A90740
+- expected_values:
     WRANGLER_KNOCK_SENS_1: 0.16114
   response: 7E8056201A90840
 - expected_values:

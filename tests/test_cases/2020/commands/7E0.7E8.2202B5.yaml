@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     WRANGLER_REQUIRED_FUEL_CHG_4: 7.57812
   response: 7E8056202B501E5
+- expected_values:
+    WRANGLER_REQUIRED_FUEL_CHG_4: 20.78125
+  response: 7E8056202B50532
