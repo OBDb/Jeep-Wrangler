@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220174
+test_cases:
+- expected_values:
+    WRANGLER_MAP: 35
+  response: 7E80562017400AF
+- expected_values:
+    WRANGLER_MAP: 36
+  response: 7E80562017400B4

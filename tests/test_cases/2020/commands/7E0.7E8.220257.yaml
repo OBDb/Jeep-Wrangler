@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220257
+test_cases:
+- expected_values:
+    WRANGLER_FUEL_MASS_CYL_3: 6.76562
+  response: 7E80562025701B1
+- expected_values:
+    WRANGLER_FUEL_MASS_CYL_3: 6.92188
+  response: 7E80562025701BB

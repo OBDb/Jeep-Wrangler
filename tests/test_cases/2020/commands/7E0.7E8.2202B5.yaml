@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2202B5
+test_cases:
+- expected_values:
+    WRANGLER_REQUIRED_FUEL_CHG_4: 7.07812
+  response: 7E8056202B501C5
+- expected_values:
+    WRANGLER_REQUIRED_FUEL_CHG_4: 7.57812
+  response: 7E8056202B501E5
