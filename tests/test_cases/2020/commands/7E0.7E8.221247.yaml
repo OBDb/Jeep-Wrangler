@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     WRANGLER_THROTTLE_INLET_P: 97.75
   response: 7E8056212473D18
+- expected_values:
+    WRANGLER_THROTTLE_INLET_P: 99.25625
+  response: 7E8056212473E09

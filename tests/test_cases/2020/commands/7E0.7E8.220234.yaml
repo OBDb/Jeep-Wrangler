@@ -19,5 +19,8 @@ test_cases:
     WRANGLER_INJ_WIDTH_CYL_1: 0.662
   response: '7E80762023400000296'
 - expected_values:
+    WRANGLER_INJ_WIDTH_CYL_1: 1.321
+  response: '7E80762023400000529'
+- expected_values:
     WRANGLER_INJ_WIDTH_CYL_1: 2.149
   response: '7E80762023400000865'
