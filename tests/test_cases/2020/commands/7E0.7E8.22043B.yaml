@@ -4,6 +4,9 @@ test_cases:
     WRANGLER_ODO: 65757.184
   response: '7E8 05 62 04 3B 1F 5B '
 - expected_values:
+    WRANGLER_ODO: 51953.664
+  response: 7E80562043B18C6
+- expected_values:
     WRANGLER_ODO: 52649.984
   response: 7E80562043B191B
 - expected_values:

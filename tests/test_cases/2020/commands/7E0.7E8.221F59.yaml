@@ -1,8 +1,20 @@
 command_id: 7E0.7E8.221F59
 test_cases:
 - expected_values:
+    WRANGLER_WASTEGATE_POS_SENS: 3.5868
+  response: 7E805621F5902DF
+- expected_values:
+    WRANGLER_WASTEGATE_POS_SENS: 3.59168
+  response: 7E805621F5902E0
+- expected_values:
     WRANGLER_WASTEGATE_POS_SENS: 3.7088
   response: 7E805621F5902F8
+- expected_values:
+    WRANGLER_WASTEGATE_POS_SENS: 3.71368
+  response: 7E805621F5902F9
+- expected_values:
+    WRANGLER_WASTEGATE_POS_SENS: 3.72344
+  response: 7E805621F5902FB
 - expected_values:
     WRANGLER_WASTEGATE_POS_SENS: 3.74784
   response: 7E805621F590300

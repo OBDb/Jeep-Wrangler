@@ -4,5 +4,20 @@ test_cases:
     WRANGLER_REQUIRED_FUEL_CHG_3: 6.76562
   response: 7E8056202B401B1
 - expected_values:
+    WRANGLER_REQUIRED_FUEL_CHG_3: 6.8125
+  response: 7E8056202B401B4
+- expected_values:
+    WRANGLER_REQUIRED_FUEL_CHG_3: 6.90625
+  response: 7E8056202B401BA
+- expected_values:
     WRANGLER_REQUIRED_FUEL_CHG_3: 7.01562
   response: 7E8056202B401C1
+- expected_values:
+    WRANGLER_REQUIRED_FUEL_CHG_3: 7.26562
+  response: 7E8056202B401D1
+- expected_values:
+    WRANGLER_REQUIRED_FUEL_CHG_3: 7.35938
+  response: 7E8056202B401D7
+- expected_values:
+    WRANGLER_REQUIRED_FUEL_CHG_3: 7.46875
+  response: 7E8056202B401DE

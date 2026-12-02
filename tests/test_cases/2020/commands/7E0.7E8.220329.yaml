@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     WRANGLER_AC_HIGH_SIDE_P: 742
   response: '7E80462032935'
+- expected_values:
+    WRANGLER_AC_HIGH_SIDE_P: 756
+  response: '7E80462032936'

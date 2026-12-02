@@ -1,8 +1,17 @@
 command_id: 7E0.7E8.22069E
 test_cases:
 - expected_values:
+    WRANGLER_VARIABLE_VLV_TIM_OIL_P: 60
+  response: 7E80462069E0F
+- expected_values:
     WRANGLER_VARIABLE_VLV_TIM_OIL_P: 120
   response: 7E80462069E1E
+- expected_values:
+    WRANGLER_VARIABLE_VLV_TIM_OIL_P: 124
+  response: 7E80462069E1F
+- expected_values:
+    WRANGLER_VARIABLE_VLV_TIM_OIL_P: 128
+  response: 7E80462069E20
 - expected_values:
     WRANGLER_VARIABLE_VLV_TIM_OIL_P: 132
   response: 7E80462069E21
