@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2206F3
+test_cases:
+- expected_values:
+    WRANGLER_FUEL_RAIL_P_06F3: 8.208
+  response: 7E8056206F32010
+- expected_values:
+    WRANGLER_FUEL_RAIL_P_06F3: 8.508
+  response: 7E8056206F3213C
