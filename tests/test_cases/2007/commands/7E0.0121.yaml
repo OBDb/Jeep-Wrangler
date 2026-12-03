@@ -4,5 +4,14 @@ test_cases:
     MIL_DIST: 333
   response: 7E8044121014D
 - expected_values:
+    MIL_DIST: 334
+  response: 7E8044121014E
+- expected_values:
+    MIL_DIST: 346
+  response: 7E8044121015A
+- expected_values:
+    MIL_DIST: 347
+  response: 7E8044121015B
+- expected_values:
     MIL_DIST: 858
   response: 7E8044121035A
