@@ -7,6 +7,9 @@ test_cases:
     EVAP_VP: -1.212
   response: 7E8044132ED10
 - expected_values:
+    EVAP_VP: -0.696
+  response: 7E8044132F520
+- expected_values:
     EVAP_VP: -0.482
   response: 7E8044132F878
 - expected_values:

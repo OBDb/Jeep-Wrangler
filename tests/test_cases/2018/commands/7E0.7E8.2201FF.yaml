@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2201FF
 test_cases:
 - expected_values:
-    WRANGLER_IAT_01FF: 28
-  response: 7E8056201FF005C
+    WRANGLER_IAT_01FF: 17
+  response: 7E8056201FF0051
 - expected_values:
     WRANGLER_IAT_01FF: 54
   response: 7E8056201FF0076

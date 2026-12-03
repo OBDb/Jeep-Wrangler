@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220944
 test_cases:
 - expected_values:
-    WRANGLER_BRAKE_BOOSTER_P: 64.15
-  response: 7E805620944190F
+    WRANGLER_BRAKE_BOOSTER_P: 61.95
+  response: '7E8056209441833'
 - expected_values:
     WRANGLER_BRAKE_BOOSTER_P: 76.8
   response: 7E8056209441E00

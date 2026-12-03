@@ -7,6 +7,9 @@ test_cases:
     CATEMP21: 208
   response: 7E804413D09B0
 - expected_values:
+    CATEMP21: 511
+  response: 7E804413D1586
+- expected_values:
     CATEMP21: 674
   response: 7E804413D1BE4
 - expected_values:
