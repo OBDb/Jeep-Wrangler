@@ -7,6 +7,9 @@ test_cases:
     WRANGLER_KNOCK_SENS_2: 0.15625
   response: 7E8056201AA0800
 - expected_values:
+    WRANGLER_KNOCK_SENS_2: 0.17578
+  response: 7E8056201AA0900
+- expected_values:
     WRANGLER_KNOCK_SENS_2: 0.19043
   response: 7E8056201AA09C0
 - expected_values:
@@ -21,3 +24,6 @@ test_cases:
 - expected_values:
     WRANGLER_KNOCK_SENS_2: 0.20996
   response: 7E8056201AA0AC0
+- expected_values:
+    WRANGLER_KNOCK_SENS_2: 0.28321
+  response: 7E8056201AA0E80

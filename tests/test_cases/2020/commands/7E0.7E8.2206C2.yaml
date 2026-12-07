@@ -1,11 +1,17 @@
 command_id: 7E0.7E8.2206C2
 test_cases:
 - expected_values:
+    WRANGLER_INT_CAM_1_OFFSET: 1.8
+  response: 7E8056206C20012
+- expected_values:
     WRANGLER_INT_CAM_1_OFFSET: 4
   response: 7E8056206C20028
 - expected_values:
     WRANGLER_INT_CAM_1_OFFSET: 27.4
   response: 7E8056206C20112
+- expected_values:
+    WRANGLER_INT_CAM_1_OFFSET: -2
+  response: 7E8056206C2FFEC
 - expected_values:
     WRANGLER_INT_CAM_1_OFFSET: -0.6
   response: 7E8056206C2FFFA

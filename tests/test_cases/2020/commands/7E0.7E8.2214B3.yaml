@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.2214B3
 test_cases:
 - expected_values:
+    WRANGLER_THROTTLE_INLET_AIR_T_RAW: 45
+  response: 7E8056214B3006D
+- expected_values:
+    WRANGLER_THROTTLE_INLET_AIR_T_RAW: 46
+  response: 7E8056214B3006E
+- expected_values:
     WRANGLER_THROTTLE_INLET_AIR_T_RAW: 53
   response: 7E8056214B30075
 - expected_values:

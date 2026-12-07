@@ -4,6 +4,12 @@ test_cases:
     WRANGLER_LOW_SIDE_ECT: 24
   response: 7E8046212C958
 - expected_values:
+    WRANGLER_LOW_SIDE_ECT: 30
+  response: 7E8046212C95E
+- expected_values:
+    WRANGLER_LOW_SIDE_ECT: 31
+  response: 7E8046212C95F
+- expected_values:
     WRANGLER_LOW_SIDE_ECT: 47
   response: 7E8046212C96F
 - expected_values:
