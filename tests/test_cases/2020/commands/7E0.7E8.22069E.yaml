@@ -4,6 +4,9 @@ test_cases:
     WRANGLER_VARIABLE_VLV_TIM_OIL_P: 60
   response: 7E80462069E0F
 - expected_values:
+    WRANGLER_VARIABLE_VLV_TIM_OIL_P: 116
+  response: 7E80462069E1D
+- expected_values:
     WRANGLER_VARIABLE_VLV_TIM_OIL_P: 120
   response: 7E80462069E1E
 - expected_values:
