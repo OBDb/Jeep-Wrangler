@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220198
+test_cases:
+- expected_values:
+    WRANGLER_ENG_TEMEPRATURE: -271.54
+  response: '7E8056201980010'
+- expected_values:
+    WRANGLER_ENG_TEMEPRATURE: -271.34
+  response: '7E8056201980012'
