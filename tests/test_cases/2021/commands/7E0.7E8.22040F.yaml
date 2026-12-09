@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22040F
+test_cases:
+- expected_values:
+    WRANGLER_FLI_7E0: 0
+  response: 7E80562040F0000
+- expected_values:
+    WRANGLER_FLI_7E0: 23.8896
+  response: 7E80562040F002A
+- expected_values:
+    WRANGLER_FLI_7E0: 27.8712
+  response: 7E80562040F0031
+- expected_values:
+    WRANGLER_FLI_7E0: 30.1464
+  response: 7E80562040F0035
+- expected_values:
+    WRANGLER_FLI_7E0: 32.9904
+  response: 7E80562040F003A
+- expected_values:
+    WRANGLER_FLI_7E0: 49.4856
+  response: 7E80562040F0057
+- expected_values:
+    WRANGLER_FLI_7E0: 51.192
+  response: 7E80562040F005A
+- expected_values:
+    WRANGLER_FLI_7E0: 65.412
+  response: 7E80562040F0073
+- expected_values:
+    WRANGLER_FLI_7E0: 69.9624
+  response: 7E80562040F007B
+- expected_values:
+    WRANGLER_FLI_7E0: 73.3752
+  response: 7E80562040F0081
