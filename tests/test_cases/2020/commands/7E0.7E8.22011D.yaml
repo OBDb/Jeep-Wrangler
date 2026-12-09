@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     WRANGLER_ECT: 87
   response: 7E80462011D97
+- expected_values:
+    WRANGLER_ECT: 88
+  response: 7E80462011D98
+- expected_values:
+    WRANGLER_ECT: 89
+  response: 7E80462011D99
