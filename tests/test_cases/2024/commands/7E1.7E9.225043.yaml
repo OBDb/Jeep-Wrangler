@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.225043
+test_cases:
+- expected_values:
+    WRANGLER_ATF_T_7E1: 65
+  response: '7E90462504369'
+- expected_values:
+    WRANGLER_ATF_T_7E1: 103
+  response: 7E9046250438F

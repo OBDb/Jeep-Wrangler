@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     WRANGLER_ATF_T_7E1: 79
   response: '7E90462504377'
+- expected_values:
+    WRANGLER_ATF_T_7E1: 80
+  response: '7E90462504378'
+- expected_values:
+    WRANGLER_ATF_T_7E1: 81
+  response: '7E90462504379'
+- expected_values:
+    WRANGLER_ATF_T_7E1: 82
+  response: 7E9046250437A
+- expected_values:
+    WRANGLER_ATF_T_7E1: 83
+  response: 7E9046250437B

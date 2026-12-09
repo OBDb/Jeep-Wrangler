@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22011D
+test_cases:
+- expected_values:
+    WRANGLER_ECT: 84
+  response: 7E80462011D94
+- expected_values:
+    WRANGLER_ECT: 105
+  response: 7E80462011DA9
