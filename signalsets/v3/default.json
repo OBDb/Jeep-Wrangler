@@ -148,7 +148,7 @@
     {"id": "WRANGLER_TRANS_SUMP_T_VAR_2",    "path": "Transmission", "fmt": {"bix": 80, "len": 8,  "max": 1020, "mul": 4,                        "unit": "fahrenheit" }, "name": "Transmission sump temperature, variant 2"},
     {"id": "WRANGLER_TRANS_TQ_CONV_T_VAR_2", "path": "Transmission", "fmt": {"bix": 96, "len": 16, "max": 1875, "mul": 9, "div": 320, "add": 32, "unit": "fahrenheit" }, "name": "Transmission torque converter temperature, variant 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "D2"}, "freq": 5, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "D2"}, "freq": 5, "filter": { "to": 2006, "from": 2018 }, "dbgfilter": { "to": 2019, "from": 2022 },
   "signals": [
     {"id": "WRANGLER_EOT_21D2", "path": "Engine", "fmt": {"bix": 56, "len": 8, "max": 191, "min": -64, "add": -64, "nullmin": -64, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
@@ -350,27 +350,27 @@
   "signals": [
     {"id": "WRANGLER_ACCEL_PEDAL_POS", "path": "Movement", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Accelerator pedal position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1247"}, "freq": 0.25, "dbgfilter": { "to": 2017, "years": [2019, 2022, 2023], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1247"}, "freq": 0.25, "filter": { "to": 2006, "from": 2018 }, "dbgfilter": { "years": [2019, 2022, 2023], "from": 2026 },
   "signals": [
     {"id": "WRANGLER_THROTTLE_INLET_P", "path": "Engine", "fmt": { "len": 16, "max": 409.5937, "div": 160, "unit": "kilopascal" }, "name": "Throttle inlet pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1250"}, "freq": 5, "dbgfilter": { "to": 2017, "years": [2019, 2022, 2023], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1250"}, "freq": 5, "filter": { "to": 2006, "from": 2018 }, "dbgfilter": { "years": [2019, 2022, 2023], "from": 2026 },
   "signals": [
     {"id": "WRANGLER_CHG_AIR_T", "path": "Battery", "fmt": { "len": 8, "max": 376, "min": -83, "mul": 9, "div": 5, "add": -83, "unit": "fahrenheit" }, "name": "Charge air temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "12C9"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2022, 2023, 2024], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "12C9"}, "freq": 5, "filter": { "to": 2006, "from": 2018 }, "dbgfilter": { "to": 2019, "years": [2022, 2023, 2024], "from": 2026 },
   "signals": [
     {"id": "WRANGLER_LOW_SIDE_ECT", "path": "Engine", "fmt": { "len": 8, "max": 191, "min": -64, "add": -64, "nullmin": -64, "unit": "celsius" }, "name": "Low side coolant temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14B1"}, "freq": 5, "dbgfilter": { "to": 2017, "years": [2019, 2022, 2023], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14B1"}, "freq": 5, "filter": { "to": 2006, "from": 2018 }, "dbgfilter": { "years": [2019, 2022, 2023], "from": 2026 },
   "signals": [
     {"id": "WRANGLER_THROTTLE_INLET_AIR_T", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 191, "min": -64, "add": -64, "unit": "celsius" }, "name": "Throttle inlet air temperature filtered"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14B3"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2022, 2023, 2024], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14B3"}, "freq": 5, "filter": { "to": 2006, "from": 2018 }, "dbgfilter": { "to": 2019, "years": [2022, 2023, 2024], "from": 2026 },
   "signals": [
     {"id": "WRANGLER_THROTTLE_INLET_AIR_T_RAW", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 191, "min": -64, "add": -64, "nullmin": -64, "unit": "celsius" }, "name": "Throttle inlet air temperature raw"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "15D4"}, "freq": 5, "dbgfilter": { "to": 2017, "years": [2019, 2022, 2023], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "15D4"}, "freq": 5, "filter": { "to": 2006, "from": 2018 }, "dbgfilter": { "years": [2019, 2022, 2023], "from": 2026 },
   "signals": [
     {"id": "WRANGLER_LOW_T_CHG_AIR_CLT", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "rpm" }, "name": "Low temperature/charge air coolant pump speed"}
   ]},
@@ -390,23 +390,23 @@
   "signals": [
     {"id": "WRANGLER_RR_WHL_SPD", "path": "Tires", "fmt": { "len": 16, "max": 1023.9843, "div": 64, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "189F"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2022, 2023], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "189F"}, "freq": 1, "filter": { "to": 2006, "from": 2018 }, "dbgfilter": { "years": [2019, 2022, 2023], "from": 2026 },
   "signals": [
     {"id": "WRANGLER_VGT_CMD_189F", "path": "Engine", "fmt": { "len": 8, "max": 98.9, "min": -100, "mul": 39, "div": 50, "add": -100, "unit": "percent" }, "name": "Variable geometry turbo actuator, commanded position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "18DE"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "18DE"}, "freq": 5, "filter": { "to": 2006, "from": 2018 },
   "signals": [
     {"id": "WRANGLER_INLET_DPF_GAS_T", "path": "Engine", "fmt": { "len": 16, "max": 1245.0102, "min": -40, "mul": 0.019608, "add": -40, "unit": "celsius" }, "name": "Diesel particulate filter inlet gas temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "18E2"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "18E2"}, "freq": 1, "filter": { "to": 2006, "from": 2018 },
   "signals": [
     {"id": "WRANGLER_DPF_DIFF_P", "path": "Engine", "fmt": { "len": 16, "max": -26214.5, "min": -32768, "div": 10, "add": -32768, "unit": "unknown" }, "name": "Diesel particulate filter differential pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "18E4"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "18E4"}, "freq": 1, "filter": { "to": 2006, "from": 2018 },
   "signals": [
     {"id": "WRANGLER_DPF_SOOT_MASS", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 763, "div": 50000, "unit": "percent" }, "name": "Diesel particulate filter soot mass"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "18E7"}, "freq": 3600, "dbgfilter": { "to": 2017, "years": [2019, 2022, 2023], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "18E7"}, "freq": 3600, "filter": { "to": 2006, "from": 2018 }, "dbgfilter": { "years": [2019, 2022, 2023], "from": 2026 },
   "signals": [
     {"id": "WRANGLER_DPF_REGENS_18E7", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "scalar" }, "name": "Total number of started regenerations"}
   ]},
@@ -422,7 +422,7 @@
   "signals": [
     {"id": "WRANGLER_FUEL_RAIL_P_TGT", "path": "Fuel", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "unknown" }, "name": "Fuel rail pressure, target"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1F59"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2019, 2022, 2023], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1F59"}, "freq": 1, "filter": { "to": 2006, "from": 2018 }, "dbgfilter": { "years": [2019, 2022, 2023], "from": 2026 },
   "signals": [
     {"id": "WRANGLER_WASTEGATE_POS_SENS", "path": "Engine", "fmt": { "len": 16, "max": 319.8107, "mul": 61, "div": 12500, "unit": "volts" }, "name": "Wastegate position sensor"}
   ]},
@@ -586,7 +586,7 @@
   "signals": [
     {"id": "WRANGLER_ATF_T_2118", "path": "Transmission", "fmt": { "len": 16, "max": 983, "min": -40, "div": 64, "add": -40, "unit": "fahrenheit" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"21": "30"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2017], "from": 2019 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"21": "30"}, "freq": 5, "filter": { "to": 2018, "from": 2026 }, "dbgfilter": { "to": 2011, "years": [2017] },
   "signals": [
     {"id": "WRANGLER_ATF_T_2130", "path": "Transmission", "fmt": {"bix": 88, "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 3"}
   ]},
@@ -618,7 +618,7 @@
   "signals": [
     {"id": "WRANGLER_ATF_T_7E1", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "fcm1": true, "cmd": {"22": "5503"}, "freq": 0.25, "dbgfilter": { "to": 2017, "years": [2022], "from": 2026 },
+{ "hdr": "7E1", "rax": "7E9", "fcm1": true, "cmd": {"22": "5503"}, "freq": 0.25, "filter": { "to": 2006, "from": 2018 }, "dbgfilter": { "years": [2022], "from": 2026 },
   "signals": [
     {"id": "WRANGLER_GEAR", "path": "Transmission", "name": "Current gear", "description": "The automatic transmission gear.", "suggestedMetric": "gear", "fmt": {"bix": 4, "len": 4, "map": {
           "0":  { "description": "Neutral",      "value": "NEUTRAL" },
@@ -637,7 +637,7 @@
         }}
     }
   ]},
-{ "hdr": "7E1", "rax": "7E9", "fcm1": true, "cmd": {"22": "5504"}, "freq": 0.25, "dbgfilter": { "to": 2017, "years": [2022], "from": 2026 },
+{ "hdr": "7E1", "rax": "7E9", "fcm1": true, "cmd": {"22": "5504"}, "freq": 0.25, "filter": { "to": 2006, "from": 2018 }, "dbgfilter": { "years": [2022], "from": 2026 },
   "signals": [
     {"id": "WRANGLER_GEAR_TARGET", "path": "Transmission", "name": "Target gear", "description": "The target gear.", "fmt": {"bix": 4, "len": 4, "map": {
           "0":  { "description": "Neutral",      "value": "NEUTRAL" },
