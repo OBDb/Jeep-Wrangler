@@ -3,3 +3,24 @@ test_cases:
 - expected_values:
     WRANGLER_MAIN_CYL_P: -40
   response: '7E9056250340000'
+- expected_values:
+    WRANGLER_MAIN_CYL_P: -27
+  response: '7E9056250340082'
+- expected_values:
+    WRANGLER_MAIN_CYL_P: -24.2
+  response: 7E905625034009E
+- expected_values:
+    WRANGLER_MAIN_CYL_P: -21.5
+  response: 7E90562503400B9
+- expected_values:
+    WRANGLER_MAIN_CYL_P: -20.4
+  response: 7E90562503400C4
+- expected_values:
+    WRANGLER_MAIN_CYL_P: -18
+  response: 7E90562503400DC
+- expected_values:
+    WRANGLER_MAIN_CYL_P: -17.8
+  response: 7E90562503400DE
+- expected_values:
+    WRANGLER_MAIN_CYL_P: -16.1
+  response: 7E90562503400EF
