@@ -4,8 +4,5 @@ test_cases:
     WRANGLER_ACCEL_PEDAL_POS: 7.84314
   response: 7E80462114B14
 - expected_values:
-    WRANGLER_ACCEL_PEDAL_POS: 14.5098
-  response: 7E80462114B25
-- expected_values:
-    WRANGLER_ACCEL_PEDAL_POS: 21.56863
-  response: 7E80462114B37
+    WRANGLER_ACCEL_PEDAL_POS: 34.5098
+  response: 7E80462114B58

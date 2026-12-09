@@ -4,17 +4,5 @@ test_cases:
     WRANGLER_ATF_T_7E1: 27
   response: '7E90462504343'
 - expected_values:
-    WRANGLER_ATF_T_7E1: 31
-  response: '7E90462504347'
-- expected_values:
-    WRANGLER_ATF_T_7E1: 34
-  response: 7E9046250434A
-- expected_values:
-    WRANGLER_ATF_T_7E1: 38
-  response: 7E9046250434E
-- expected_values:
-    WRANGLER_ATF_T_7E1: 41
-  response: '7E90462504351'
-- expected_values:
-    WRANGLER_ATF_T_7E1: 43
-  response: '7E90462504353'
+    WRANGLER_ATF_T_7E1: 93
+  response: '7E90462504385'

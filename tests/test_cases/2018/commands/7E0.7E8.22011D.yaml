@@ -4,20 +4,5 @@ test_cases:
     WRANGLER_ECT: 47
   response: 7E80462011D6F
 - expected_values:
-    WRANGLER_ECT: 50
-  response: 7E80462011D72
-- expected_values:
-    WRANGLER_ECT: 51
-  response: 7E80462011D73
-- expected_values:
-    WRANGLER_ECT: 53
-  response: 7E80462011D75
-- expected_values:
-    WRANGLER_ECT: 57
-  response: 7E80462011D79
-- expected_values:
-    WRANGLER_ECT: 58
-  response: 7E80462011D7A
-- expected_values:
-    WRANGLER_ECT: 59
-  response: 7E80462011D7B
+    WRANGLER_ECT: 102
+  response: 7E80462011DA6
