@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2218E7|f=2018-;-2006
+test_cases:
+- expected_values:
+    WRANGLER_DPF_REGENS_18E7: 323
+  response: 7E8056218E70143
+- expected_values:
+    WRANGLER_DPF_REGENS_18E7: 341
+  response: 7E8056218E70155
+- expected_values:
+    WRANGLER_DPF_REGENS_18E7: 1670
+  response: 7E8056218E70686
+- expected_values:
+    WRANGLER_DPF_REGENS_18E7: 1672
+  response: 7E8056218E70688
+- expected_values:
+    WRANGLER_DPF_REGENS_18E7: 1675
+  response: 7E8056218E7068B

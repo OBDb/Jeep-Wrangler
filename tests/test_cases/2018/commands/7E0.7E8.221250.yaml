@@ -1,8 +1,0 @@
-command_id: 7E0.7E8.221250
-test_cases:
-- expected_values:
-    WRANGLER_CHG_AIR_T: 57.4
-  response: 7E8046212504E
-- expected_values:
-    WRANGLER_CHG_AIR_T: 113.2
-  response: 7E8046212506D
