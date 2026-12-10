@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     WRANGLER_ENG_TEMEPRATURE: null
   response: '7E8056201980000'
+- expected_values:
+    WRANGLER_ENG_TEMEPRATURE: -272.94
+  response: '7E8056201980002'
+- expected_values:
+    WRANGLER_ENG_TEMEPRATURE: -271.54
+  response: '7E8056201980010'
+- expected_values:
+    WRANGLER_ENG_TEMEPRATURE: -271.34
+  response: '7E8056201980012'
+- expected_values:
+    WRANGLER_ENG_TEMEPRATURE: 546.26
+  response: '7E8056201982002'
+- expected_values:
+    WRANGLER_ENG_TEMEPRATURE: 547.86
+  response: '7E8056201982012'
