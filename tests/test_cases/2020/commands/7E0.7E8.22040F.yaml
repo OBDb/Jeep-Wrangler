@@ -1,14 +1,8 @@
 command_id: 7E0.7E8.22040F
 test_cases:
 - expected_values:
-    WRANGLER_FLI_7E0: 23.3208
-  response: 7E80562040F0029
+    WRANGLER_FLI_7E0: 22.752
+  response: 7E80562040F0028
 - expected_values:
-    WRANGLER_FLI_7E0: 49.4856
-  response: 7E80562040F0057
-- expected_values:
-    WRANGLER_FLI_7E0: 59.1552
-  response: 7E80562040F0068
-- expected_values:
-    WRANGLER_FLI_7E0: 82.476
-  response: 7E80562040F0091
+    WRANGLER_FLI_7E0: 104.6592
+  response: 7E80562040F00B8
