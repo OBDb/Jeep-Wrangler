@@ -7,6 +7,12 @@ test_cases:
     4C0100962A0F2007C3C
     4C02100515DF2007C3C
 - expected_values:
+    WRANGLER_TP_FR: 31
+    WRANGLER_TT_FR: 17
+  response: |-
+    4C0100962A0F2007C43
+    4C021380B5DF2007C43
+- expected_values:
     WRANGLER_TP_FR: 31.5
     WRANGLER_TT_FR: 18
   response: |-
