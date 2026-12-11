@@ -447,6 +447,16 @@ test_cases:
     7E8076201CA00003420
     7E80462067C4A
 - expected_values:
+    AAT: 3
+  response: |-
+    7E80341462B
+    7E8056201D50620
+    7E80562019E03A6
+    7E8046203D620
+    7E804620227AD
+    7E80462012743
+    7E80462067C4C
+- expected_values:
     AAT: 8
   response: |-
     7E803414630

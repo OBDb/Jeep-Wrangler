@@ -351,6 +351,17 @@ test_cases:
     7E8076201CA00000F56
     7E80462067C1C
 - expected_values:
+    IAT: 14
+  response: |-
+    7E803410F36
+    7E8046201234E
+    7E8056201D50664
+    7E80562019E03A4
+    7E8046203D621
+    7E804620227AD
+    7E80462012743
+    7E80462067C4F
+- expected_values:
     IAT: 20
   response: |-
     7E803410F3C
