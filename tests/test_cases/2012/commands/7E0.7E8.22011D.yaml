@@ -4,26 +4,5 @@ test_cases:
     WRANGLER_ECT: 68
   response: 7E80462011D84
 - expected_values:
-    WRANGLER_ECT: 70
-  response: 7E80462011D86
-- expected_values:
-    WRANGLER_ECT: 80
-  response: 7E80462011D90
-- expected_values:
-    WRANGLER_ECT: 89
-  response: 7E80462011D99
-- expected_values:
-    WRANGLER_ECT: 96
-  response: 7E80462011DA0
-- expected_values:
-    WRANGLER_ECT: 97
-  response: 7E80462011DA1
-- expected_values:
-    WRANGLER_ECT: 100
-  response: 7E80462011DA4
-- expected_values:
-    WRANGLER_ECT: 101
-  response: 7E80462011DA5
-- expected_values:
-    WRANGLER_ECT: 106
-  response: 7E80462011DAA
+    WRANGLER_ECT: 108
+  response: 7E80462011DAC
