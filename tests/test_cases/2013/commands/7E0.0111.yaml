@@ -804,6 +804,16 @@ test_cases:
     TP: 11.76471
   response: |-
     7E80341111E
+    7E8056201D50517
+    7E80562019E03A9
+    7E8046203D647
+    7E804620227A9
+    7E80462012740
+    7E80462067C4A
+- expected_values:
+    TP: 11.76471
+  response: |-
+    7E80341111E
     7E8076201CA00000E01
     7E80462067C4B
 - expected_values:
@@ -824,6 +834,18 @@ test_cases:
     7E80462022775
     7E80462012754
     7E80462067C12
+- expected_values:
+    TP: 12.15686
+  response: |-
+    7E80341111F
+    7E80462011D97
+    7E80462012348
+    7E8056201D50272
+    7E80562019E03A8
+    7E8046203D600
+    7E804620227A8
+    7E80462012740
+    7E80462067C37
 - expected_values:
     TP: 12.15686
   response: |-
@@ -871,18 +893,6 @@ test_cases:
     7E8056201D506F6
     7E80562019E03A5
     7E8046203D666
-- expected_values:
-    TP: 12.15686
-  response: |-
-    7E80341111F
-    7E80462011DA6
-    7E80462012374
-    7E8056201D502AF
-    7E80562019E038F
-    7E8046203D600
-    7E80462022773
-    7E80462012756
-    7E80462067C10
 - expected_values:
     TP: 12.15686
   response: |-
@@ -1147,18 +1157,6 @@ test_cases:
     7E80462022771
     7E80462012755
     7E80462067C39
-- expected_values:
-    TP: 12.54902
-  response: |-
-    7E803411120
-    7E80462011DA9
-    7E8046201236C
-    7E8056201D506F3
-    7E80562019E0390
-    7E8046203D666
-    7E804620227A8
-    7E8046201275A
-    7E80462067C0A
 - expected_values:
     TP: 12.54902
   response: |-
@@ -1689,16 +1687,6 @@ test_cases:
     TP: 16.47059
   response: |-
     7E80341112A
-    7E8056201D5071C
-    7E80562019E03A8
-    7E8046203D661
-    7E80462022774
-    7E80462012754
-    7E80462067C55
-- expected_values:
-    TP: 16.47059
-  response: |-
-    7E80341112A
     7E8076201CA00003F45
     7E80462067C37
     7E80462011DA5
@@ -2115,6 +2103,15 @@ test_cases:
     7E8056201D507D9
     7E80562019E039D
     7E8046203D66D
+- expected_values:
+    TP: 23.13725
+  response: |-
+    7E80341113B
+    7E80562019E03AE
+    7E8046203D648
+    7E804620227AA
+    7E80462012740
+    7E80462067C49
 - expected_values:
     TP: 23.52941
   response: |-
@@ -2544,16 +2541,6 @@ test_cases:
     7E80462022787
     7E8046201274F
     7E80462067C39
-- expected_values:
-    TP: 40
-  response: |-
-    7E803411166
-    7E8056201D507F6
-    7E80562019E0392
-    7E8046203D66D
-    7E804620227A7
-    7E8046201275A
-    7E80462067C22
 - expected_values:
     TP: 40.39216
   response: |-

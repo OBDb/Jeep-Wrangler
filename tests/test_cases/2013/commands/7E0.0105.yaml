@@ -295,6 +295,17 @@ test_cases:
     ECT: 61
   response: |-
     7E803410565
+    7E8046201234E
+    7E8056201D50905
+    7E80562019E03A8
+    7E8046203D61A
+    7E804620227AA
+    7E80462012740
+    7E80462067C29
+- expected_values:
+    ECT: 61
+  response: |-
+    7E803410565
     7E804620227C0
     7E80462012743
     7E8076201CA00001DBF
@@ -537,6 +548,16 @@ test_cases:
     7E80562019E03B7
     7E8046203D62D
 - expected_values:
+    ECT: 76
+  response: |-
+    7E803410574
+    7E8056201D5085F
+    7E80562019E03AC
+    7E8046203D646
+    7E804620227AA
+    7E80462012740
+    7E80462067C5C
+- expected_values:
     ECT: 78
   response: |-
     7E803410576
@@ -641,6 +662,17 @@ test_cases:
     ECT: 87
   response: |-
     7E80341057F
+    7E80462012348
+    7E8056201D50298
+    7E80562019E03AA
+    7E8046203D600
+    7E804620227A8
+    7E80462012740
+    7E80462067C16
+- expected_values:
+    ECT: 87
+  response: |-
+    7E80341057F
     7E8056201D50533
     7E80562019E0377
     7E8046203D61A
@@ -706,6 +738,16 @@ test_cases:
     7E80462022775
     7E80462012754
     7E80462067C3C
+- expected_values:
+    ECT: 90
+  response: |-
+    7E803410582
+    7E8056201D502A8
+    7E80562019E03A7
+    7E8046203D600
+    7E804620227A8
+    7E80462012740
+    7E80462067C0F
 - expected_values:
     ECT: 90
   response: |-
@@ -1655,16 +1697,6 @@ test_cases:
     ECT: 99
   response: |-
     7E80341058B
-    7E8056201D5071F
-    7E80562019E03A5
-    7E8046203D662
-    7E80462022774
-    7E80462012755
-    7E80462067C57
-- expected_values:
-    ECT: 99
-  response: |-
-    7E80341058B
     7E8056201D507AF
     7E80562019E03B5
     7E8046203D650
@@ -1990,26 +2022,6 @@ test_cases:
     7E80462012754
     7E8076201CA00008E2D
     7E80462067C35
-- expected_values:
-    ECT: 100
-  response: |-
-    7E80341058C
-    7E8056201D507DA
-    7E80562019E03A6
-    7E8046203D66D
-    7E80462022774
-    7E80462012755
-    7E80462067C4B
-- expected_values:
-    ECT: 100
-  response: |-
-    7E80341058C
-    7E8056201D5082E
-    7E80562019E03A4
-    7E8046203D671
-    7E80462022781
-    7E80462012750
-    7E80462067C3F
 - expected_values:
     ECT: 100
   response: |-
@@ -2589,31 +2601,10 @@ test_cases:
     7E8076201CA00001015
     7E80462067C19
 - expected_values:
-    ECT: 103
-  response: |-
-    7E80341058F
-    7E8056201D507FC
-    7E80562019E0393
-    7E8046203D66E
-    7E804620227A7
-    7E8046201275A
-    7E80462067C2D
-- expected_values:
     ECT: 104
   response: |-
     7E803410590
     7E80462011DA8
-- expected_values:
-    ECT: 104
-  response: |-
-    7E803410590
-    7E80462012373
-    7E8056201D5050A
-    7E80562019E0380
-    7E8046203D644
-    7E80462022778
-    7E80462012762
-    7E80462067C3C
 - expected_values:
     ECT: 104
   response: |-
