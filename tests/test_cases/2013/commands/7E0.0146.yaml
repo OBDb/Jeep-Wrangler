@@ -457,6 +457,17 @@ test_cases:
     7E80462012743
     7E80462067C4C
 - expected_values:
+    AAT: 5
+  response: |-
+    7E80341462D
+    7E8046201235B
+    7E8056201D502A8
+    7E80562019E03B6
+    7E8046203D600
+    7E804620227A8
+    7E80462012741
+    7E80462067C14
+- expected_values:
     AAT: 8
   response: |-
     7E803414630
