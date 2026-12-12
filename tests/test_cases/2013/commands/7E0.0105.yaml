@@ -548,6 +548,17 @@ test_cases:
     7E80562019E03B7
     7E8046203D62D
 - expected_values:
+    ECT: 75
+  response: |-
+    7E803410573
+    7E8046201234E
+    7E8056201D50564
+    7E80562019E03A8
+    7E8046203D63D
+    7E804620227AB
+    7E80462012740
+    7E80462067C3F
+- expected_values:
     ECT: 76
   response: |-
     7E803410574
@@ -595,6 +606,12 @@ test_cases:
     7E80462012742
     7E8076201CA00001359
     7E80462067CFE
+- expected_values:
+    ECT: 80
+  response: |-
+    7E803410578
+    7E80462012740
+    7E80462067C41
 - expected_values:
     ECT: 81
   response: |-
@@ -1237,6 +1254,14 @@ test_cases:
     7E80462012740
     7E8076201CA00001825
     7E80462067C10
+- expected_values:
+    ECT: 98
+  response: |-
+    7E80341058A
+    7E8046203D622
+    7E804620227A6
+    7E80462012745
+    7E80462067C3E
 - expected_values:
     ECT: 98
   response: |-
@@ -2445,6 +2470,16 @@ test_cases:
     ECT: 102
   response: |-
     7E80341058E
+    7E8056201D507AA
+    7E80562019E03AE
+    7E8046203D66B
+    7E804620227A8
+    7E80462012745
+    7E80462067C4C
+- expected_values:
+    ECT: 102
+  response: |-
+    7E80341058E
     7E8056201D507ED
     7E80562019E038D
     7E8046203D618
@@ -2744,17 +2779,6 @@ test_cases:
     ECT: 105
   response: |-
     7E803410591
-    7E8046201237C
-    7E8056201D504C6
-    7E80562019E0376
-    7E8046203D626
-    7E80462022774
-    7E8046201275F
-    7E80462067C3F
-- expected_values:
-    ECT: 105
-  response: |-
-    7E803410591
     7E80462012764
     7E8076201CA00006388
     7E80462067C40
@@ -3030,6 +3054,18 @@ test_cases:
     7E8076201CA000015FB
     7E80462067C18
 - expected_values:
+    ECT: 98
+  response: |-
+    7E80462011DA2
+    7E80341058A
+    7E8046201234D
+    7E8056201D50614
+    7E80562019E03A2
+    7E8046203D61A
+    7E804620227A7
+    7E80462012745
+    7E80462067C4A
+- expected_values:
     ECT: 99
   response: |-
     7E80462011DA3
@@ -3069,18 +3105,6 @@ test_cases:
     7E8056201D50676
     7E80562019E0394
     7E8046203D635
-- expected_values:
-    ECT: 103
-  response: |-
-    7E80462011DA7
-    7E80341058F
-    7E80462012364
-    7E8056201D507C1
-    7E80562019E039F
-    7E8046203D659
-    7E80462022796
-    7E80462012755
-    7E80462067C31
 - expected_values:
     ECT: 106
   response: |-
