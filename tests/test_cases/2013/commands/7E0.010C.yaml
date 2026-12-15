@@ -138,6 +138,17 @@ test_cases:
     7E8076201CA00000FDD
     7E80462067C23
 - expected_values:
+    RPM: 710
+  response: |-
+    7E804410C0B18
+    7E80462012376
+    7E8056201D502C4
+    7E80562019E03AB
+    7E8046203D600
+    7E804620227A0
+    7E80462012740
+    7E80462067C0F
+- expected_values:
     RPM: 788
   response: |-
     7E804410C0C50
@@ -241,17 +252,6 @@ test_cases:
     7E8046201273D
     7E8076201CA00005105
     7E80462067C3F
-- expected_values:
-    RPM: 1244
-  response: |-
-    7E804410C1370
-    7E80462012351
-    7E8056201D504DB
-    7E80562019E03B8
-    7E8046203D628
-    7E804620227A7
-    7E80462012741
-    7E80462067C3E
 - expected_values:
     RPM: 1249
   response: |-
