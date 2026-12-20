@@ -138,7 +138,7 @@
     {"id": "WRANGLER_FUEL_P_SENS_1000_S", "path": "Fuel",    "fmt": {           "len": 16, "max": 118,            "div": 552,            "unit": "psi"        }, "name": "Fuel pressure sensor, 1000's psi"},
     {"id": "WRANGLER_CHG_AIR_COOLER_T",   "path": "Battery", "fmt": {"bix": 96, "len": 16, "max": 1875, "mul": 9, "div": 320, "add": 32, "unit": "fahrenheit" }, "name": "Charge air cooler outlet temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "B7"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2014, 2015, 2016, 2017, 2019, 2020], "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "B7"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2014, 2015, 2016, 2017, 2019], "from": 2022 },
   "signals": [
     {"id": "WRANGLER_FUEL_P", "path": "Fuel", "fmt": {"bix": 200, "len": 16, "max": 6553, "div": 10, "unit": "kilopascal" }, "name": "Fuel pressure"}
   ]},
@@ -342,7 +342,7 @@
   "signals": [
     {"id": "WRANGLER_BRAKE_BOOSTER_P", "path": "Control", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "kilopascal" }, "name": "Brake booster pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0ECA"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2017, 2019, 2020], "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0ECA"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2017, 2019], "from": 2022 },
   "signals": [
     {"id": "WRANGLER_MDS_ACTIVE", "path": "Engine", "fmt": {"bix": 4, "len": 1, "max": 1, "unit": "offon" }, "name": "Multi-displacement system active"}
   ]},
