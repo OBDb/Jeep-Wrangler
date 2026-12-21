@@ -13,5 +13,5 @@ test_cases:
     WRANGLER_ODO: 56270.848
   response: 7E80562043B1AD5
 - expected_values:
-    WRANGLER_ODO: 84664.32
-  response: 7E80562043B285F
+    WRANGLER_ODO: 91463.68
+  response: 7E80562043B2B9D
