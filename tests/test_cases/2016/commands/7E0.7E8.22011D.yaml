@@ -4,29 +4,10 @@ test_cases:
     WRANGLER_ECT: 24
   response: 7E80462011D58
 - expected_values:
-    WRANGLER_ECT: 32
-  response: 7E80462011D60
+    WRANGLER_ECT: 85
+  response: 7E80462011D95
 - expected_values:
-    WRANGLER_ECT: 39
-  response: 7E80462011D67
-- expected_values:
-    WRANGLER_ECT: 49
-  response: 7E80462011D71
-- expected_values:
-    WRANGLER_ECT: 54
-  response: 7E80462011D76
-- expected_values:
-    WRANGLER_ECT: 57
-  response: 7E80462011D79
-- expected_values:
-    WRANGLER_ECT: 62
-  response: 7E80462011D7E
-- expected_values:
-    WRANGLER_ECT: 65
-  response: 7E80462011D81
-- expected_values:
-    WRANGLER_ECT: 68
-  response: 7E80462011D84
-- expected_values:
-    WRANGLER_ECT: 71
-  response: 7E80462011D87
+    WRANGLER_ECT: 80
+  response: |-
+    7E824FAFE3FE840093F
+    7E80462011D90

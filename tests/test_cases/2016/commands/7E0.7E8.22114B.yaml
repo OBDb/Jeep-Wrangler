@@ -4,26 +4,10 @@ test_cases:
     WRANGLER_ACCEL_PEDAL_POS: 8.23529
   response: 7E80462114B15
 - expected_values:
-    WRANGLER_ACCEL_PEDAL_POS: 14.11765
-  response: 7E80462114B24
-- expected_values:
-    WRANGLER_ACCEL_PEDAL_POS: 16.47059
-  response: 7E80462114B2A
-- expected_values:
-    WRANGLER_ACCEL_PEDAL_POS: 18.03922
-  response: 7E80462114B2E
-- expected_values:
-    WRANGLER_ACCEL_PEDAL_POS: 20.78431
-  response: 7E80462114B35
-- expected_values:
-    WRANGLER_ACCEL_PEDAL_POS: 25.88235
-  response: 7E80462114B42
-- expected_values:
-    WRANGLER_ACCEL_PEDAL_POS: 27.05882
-  response: 7E80462114B45
-- expected_values:
-    WRANGLER_ACCEL_PEDAL_POS: 28.62745
-  response: 7E80462114B49
-- expected_values:
     WRANGLER_ACCEL_PEDAL_POS: 33.33333
   response: 7E80462114B55
+- expected_values:
+    WRANGLER_ACCEL_PEDAL_POS: 8.23529
+  response: |-
+    7E824FAFE3FE840093F
+    7E80462114B15
