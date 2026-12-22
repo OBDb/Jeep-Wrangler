@@ -4,8 +4,8 @@ test_cases:
     WRANGLER_ATF_T_215C: 52
   response: 7E907615C0000024E66
 - expected_values:
-    WRANGLER_ATF_T_215C: 61
-  response: 7E907615C001004446F
+    WRANGLER_ATF_T_215C: 66
+  response: 7E907615C0000044474
 - expected_values:
     WRANGLER_ATF_T_215C: 34
   response: 7E907615C00B0015254
