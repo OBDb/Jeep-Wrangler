@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     WRANGLER_FLI_INPUT: 54.90196
   response: 7E8046202278C
+- expected_values:
+    WRANGLER_FLI_INPUT: 58.82353
+  response: '7E80462022796'
+- expected_values:
+    WRANGLER_FLI_INPUT: 59.60784
+  response: '7E80462022798'

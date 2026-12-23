@@ -4,6 +4,9 @@ test_cases:
     WRANGLER_IAT_01FF: 12
   response: 7E8056201FF004C
 - expected_values:
+    WRANGLER_IAT_01FF: 21
+  response: 7E8056201FF0055
+- expected_values:
     WRANGLER_IAT_01FF: 37
   response: 7E8056201FF0065
 - expected_values:
