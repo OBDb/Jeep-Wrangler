@@ -1524,6 +1524,15 @@ test_cases:
     ECT: 98
   response: |-
     7E80341058A
+    7E80562019E03AD
+    7E8046203D65F
+    7E8046202277C
+    7E8046201274B
+    7E80462067C2F
+- expected_values:
+    ECT: 98
+  response: |-
+    7E80341058A
     7E80562019E03B3
     7E8046203D642
     7E80462022788
@@ -1827,15 +1836,6 @@ test_cases:
     7E8046201274A
     7E8076201CA000011B1
     7E80462067CF8
-- expected_values:
-    ECT: 99
-  response: |-
-    7E80341058B
-    7E80562019E03A1
-    7E8046203D664
-    7E80462022774
-    7E80462012755
-    7E80462067C4B
 - expected_values:
     ECT: 99
   response: |-
