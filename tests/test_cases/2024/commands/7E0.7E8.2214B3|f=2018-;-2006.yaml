@@ -2,4 +2,7 @@ command_id: 7E0.7E8.2214B3|f=2018-;-2006
 test_cases:
 - expected_values:
     WRANGLER_THROTTLE_INLET_AIR_T_RAW: null
+  response: "2214B31\n7E8 05 62 14 B3 00 00 "
+- expected_values:
+    WRANGLER_THROTTLE_INLET_AIR_T_RAW: null
   response: 7E8056214B30000
