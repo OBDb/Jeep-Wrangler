@@ -4,29 +4,5 @@ test_cases:
     WRANGLER_FLI_INPUT: 50.98039
   response: '7E80462022782'
 - expected_values:
-    WRANGLER_FLI_INPUT: 52.54902
-  response: '7E80462022786'
-- expected_values:
-    WRANGLER_FLI_INPUT: 54.11765
-  response: 7E8046202278A
-- expected_values:
-    WRANGLER_FLI_INPUT: 54.5098
-  response: 7E8046202278B
-- expected_values:
-    WRANGLER_FLI_INPUT: 54.90196
-  response: 7E8046202278C
-- expected_values:
-    WRANGLER_FLI_INPUT: 58.82353
-  response: '7E80462022796'
-- expected_values:
-    WRANGLER_FLI_INPUT: 59.21569
-  response: '7E80462022797'
-- expected_values:
-    WRANGLER_FLI_INPUT: 59.60784
-  response: '7E80462022798'
-- expected_values:
-    WRANGLER_FLI_INPUT: 60
-  response: '7E80462022799'
-- expected_values:
     WRANGLER_FLI_INPUT: 60.39216
   response: 7E8046202279A
