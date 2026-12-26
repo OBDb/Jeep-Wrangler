@@ -4,5 +4,5 @@ test_cases:
     WRANGLER_FLI_INPUT: 40.78431
   response: '7E80462022768'
 - expected_values:
-    WRANGLER_FLI_INPUT: 60.39216
-  response: 7E8046202279A
+    WRANGLER_FLI_INPUT: 69.41176
+  response: 7E804620227B1
