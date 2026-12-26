@@ -333,6 +333,17 @@ test_cases:
     7E8046201274C
     7E80462067C49
 - expected_values:
+    RPM: 762
+  response: |-
+    7E804410C0BE8
+    7E8046201235D
+    7E8056201D502FA
+    7E80562019E03A5
+    7E8046203D600
+    7E8046202277C
+    7E80462012742
+    7E80462067C10
+- expected_values:
     RPM: 788
   response: |-
     7E804410C0C50

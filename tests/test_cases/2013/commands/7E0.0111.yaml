@@ -1362,12 +1362,6 @@ test_cases:
     TP: 12.54902
   response: |-
     7E803411120
-    7E80462012756
-    7E80462067C1F
-- expected_values:
-    TP: 12.54902
-  response: |-
-    7E803411120
     7E804620227C3
     7E80462012764
     7E8076201CA00001A1E
@@ -2983,6 +2977,12 @@ test_cases:
     7E803411139
     7E8076201CA000094E1
     7E80462067C4B
+- expected_values:
+    TP: 38.03922
+  response: |-
+    7E80462012742
+    7E803411161
+    7E80462067C44
 - expected_values:
     TP: 12.15686
   response: |-
