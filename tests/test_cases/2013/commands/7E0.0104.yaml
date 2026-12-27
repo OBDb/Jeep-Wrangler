@@ -1872,6 +1872,14 @@ test_cases:
     7E80562019E03AD
     7E8046203D679
 - expected_values:
+    LOAD_PCT: 36.47059
+  response: |-
+    7E80341045D
+    7E8046203D615
+    7E80462022775
+    7E80462012746
+    7E80462067C0C
+- expected_values:
     LOAD_PCT: 36.86275
   response: |-
     7E80341045E
