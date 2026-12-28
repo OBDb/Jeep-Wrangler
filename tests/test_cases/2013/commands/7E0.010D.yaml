@@ -715,6 +715,15 @@ test_cases:
     VSS: 0
   response: |-
     7E803410D00
+    7E80562019E039D
+    7E8046203D600
+    7E804620227C3
+    7E80462012744
+    7E80462067C1A
+- expected_values:
+    VSS: 0
+  response: |-
+    7E803410D00
     7E80562019E039F
     7E8046203D600
     7E80462022774
@@ -2227,15 +2236,6 @@ test_cases:
     7E80462012745
     7E8076201CA0000E7D3
     7E80462067C3D
-- expected_values:
-    VSS: 60
-  response: |-
-    7E803410D3C
-    7E80562019E03A7
-    7E8046203D64A
-    7E804620227C3
-    7E80462012744
-    7E80462067C32
 - expected_values:
     VSS: 61
   response: |-
