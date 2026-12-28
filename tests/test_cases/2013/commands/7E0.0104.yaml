@@ -461,6 +461,17 @@ test_cases:
     LOAD_PCT: 11.37255
   response: |-
     7E80341041D
+    7E80462012355
+    7E8056201D50713
+    7E80562019E03A4
+    7E8046203D668
+    7E804620227C3
+    7E80462012745
+    7E80462067C0B
+- expected_values:
+    LOAD_PCT: 11.37255
+  response: |-
+    7E80341041D
     7E80462012358
     7E8056201D505A7
     7E80562019E03B6
@@ -507,6 +518,18 @@ test_cases:
     7E80462012748
     7E8076201CA00001336
     7E80462067C03
+- expected_values:
+    LOAD_PCT: 11.37255
+  response: |-
+    7E80341041D
+    7E804620227C3
+    7E80462012744
+    7E80462067C04
+- expected_values:
+    LOAD_PCT: 11.37255
+  response: |-
+    7E80341041D
+    7E80462067C00
 - expected_values:
     LOAD_PCT: 11.76471
   response: |-
@@ -796,11 +819,6 @@ test_cases:
     7E80462012742
     7E8076201CA000012AF
     7E80462067C4C
-- expected_values:
-    LOAD_PCT: 13.72549
-  response: |-
-    7E803410423
-    7E80462067C40
 - expected_values:
     LOAD_PCT: 13.72549
   response: |-
@@ -1641,15 +1659,10 @@ test_cases:
     7E80562019E03AA
     7E8046203D607
 - expected_values:
-    LOAD_PCT: 29.41176
+    LOAD_PCT: 29.80392
   response: |-
-    7E80341044B
-    7E8056201D502B1
-    7E80562019E03A3
-    7E8046203D60D
-    7E804620227AD
-    7E80462012743
-    7E80462067C40
+    7E80341044C
+    7E80562019E03A2
 - expected_values:
     LOAD_PCT: 29.80392
   response: |-
@@ -1776,6 +1789,13 @@ test_cases:
     7E80462012741
     7E8076201CA00001430
     7E80462067C14
+- expected_values:
+    LOAD_PCT: 32.15686
+  response: |-
+    7E803410452
+    7E804620227C3
+    7E80462012744
+    7E80462067C4B
 - expected_values:
     LOAD_PCT: 32.15686
   response: |-
@@ -1982,13 +2002,6 @@ test_cases:
     7E803410463
     7E80462067C4F
 - expected_values:
-    LOAD_PCT: 39.21569
-  response: |-
-    7E803410464
-    7E8046202277A
-    7E80462012742
-    7E80462067C49
-- expected_values:
     LOAD_PCT: 40
   response: |-
     7E803410466
@@ -2101,6 +2114,18 @@ test_cases:
     7E8046201274A
     7E8076201CA00000FDC
     7E80462067C58
+- expected_values:
+    LOAD_PCT: 44.70588
+  response: |-
+    7E803410472
+    7E80462011DA4
+    7E80462012354
+    7E8056201D506BE
+    7E80562019E039F
+    7E8046203D625
+    7E804620227C3
+    7E80462012744
+    7E80462067C52
 - expected_values:
     LOAD_PCT: 45.09804
   response: |-
@@ -2367,6 +2392,15 @@ test_cases:
     7E8076201CA000019F4
     7E80462067C53
 - expected_values:
+    LOAD_PCT: 54.90196
+  response: |-
+    7E80341048C
+    7E80562019E0396
+    7E8046203D60B
+    7E804620227C3
+    7E80462012745
+    7E80462067C12
+- expected_values:
     LOAD_PCT: 56.07843
   response: |-
     7E80341048F
@@ -2386,6 +2420,12 @@ test_cases:
     7E80462012751
     7E8076201CA000050C7
     7E80462067C24
+- expected_values:
+    LOAD_PCT: 56.47059
+  response: |-
+    7E803410490
+    7E80462012745
+    7E80462067C28
 - expected_values:
     LOAD_PCT: 56.47059
   response: |-
@@ -2527,15 +2567,6 @@ test_cases:
     7E80462012741
     7E8076201CA0000CE67
     7E80462067C4B
-- expected_values:
-    LOAD_PCT: 62.7451
-  response: |-
-    7E8034104A0
-    7E80562019E03B7
-    7E8046203D652
-    7E804620227A7
-    7E80462012741
-    7E80462067C46
 - expected_values:
     LOAD_PCT: 63.13725
   response: |-
@@ -2798,6 +2829,16 @@ test_cases:
     7E80462012350
     7E8056201D50A3D
 - expected_values:
+    LOAD_PCT: 71.76471
+  response: |-
+    7E8034104B7
+    7E8056201D50757
+    7E80562019E03A4
+    7E8046203D666
+    7E804620227C3
+    7E80462012744
+    7E80462067C39
+- expected_values:
     LOAD_PCT: 72.15686
   response: |-
     7E8034104B8
@@ -3008,15 +3049,6 @@ test_cases:
     7E80462012740
     7E8076201CA000110ED
     7E80462067C3D
-- expected_values:
-    LOAD_PCT: 78.82353
-  response: |-
-    7E8034104C9
-    7E80562019E03AF
-    7E8046203D623
-    7E8046202277D
-    7E8046201274A
-    7E80462067C3B
 - expected_values:
     LOAD_PCT: 79.21569
   response: |-
@@ -3248,11 +3280,6 @@ test_cases:
     7E8076201CA0001356E
     7E80462067C35
 - expected_values:
-    LOAD_PCT: 94.90196
-  response: |-
-    7E8034104F2
-    7E8046201235C
-- expected_values:
     LOAD_PCT: 95.29412
   response: |-
     7E8034104F3
@@ -3270,6 +3297,11 @@ test_cases:
     7E8046202277E
     7E80462012749
     7E80462067C22
+- expected_values:
+    LOAD_PCT: 96.47059
+  response: |-
+    7E8034104F6
+    7E80462011DA2
 - expected_values:
     LOAD_PCT: 96.86275
   response: |-
@@ -3372,6 +3404,15 @@ test_cases:
     7E80462012754
     7E8076201CA0001618F
     7E80462067C2C
+- expected_values:
+    LOAD_PCT: 100
+  response: |-
+    7E8034104FF
+    7E80562019E03A2
+    7E8046203D637
+    7E804620227C3
+    7E80462012744
+    7E80462067C11
 - expected_values:
     LOAD_PCT: 100
   response: |-

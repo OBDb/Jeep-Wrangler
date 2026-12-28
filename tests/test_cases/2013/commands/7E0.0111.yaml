@@ -378,6 +378,16 @@ test_cases:
     TP: 11.37255
   response: |-
     7E80341111D
+    7E8056201D5058E
+    7E80562019E03A3
+    7E8046203D630
+    7E804620227C3
+    7E80462012744
+    7E80462067CFD
+- expected_values:
+    TP: 11.37255
+  response: |-
+    7E80341111D
     7E8076201CA000011AD
     7E80462067CF6
 - expected_values:
@@ -659,6 +669,17 @@ test_cases:
     7E80462012746
     7E8076201CA00000F95
     7E80462067C19
+- expected_values:
+    TP: 11.76471
+  response: |-
+    7E80341111E
+    7E80462012357
+    7E8056201D502E3
+    7E80562019E039D
+    7E8046203D617
+    7E804620227C3
+    7E80462012744
+    7E80462067C2F
 - expected_values:
     TP: 11.76471
   response: |-
@@ -1012,6 +1033,18 @@ test_cases:
     TP: 12.15686
   response: |-
     7E80341111F
+    7E80462011DA1
+    7E80462012350
+    7E8056201D50613
+    7E80562019E03A5
+    7E8046203D65A
+    7E804620227C3
+    7E80462012744
+    7E80462067C04
+- expected_values:
+    TP: 12.15686
+  response: |-
+    7E80341111F
     7E80462011DA4
     7E80462012353
     7E8056201D506EC
@@ -1204,6 +1237,15 @@ test_cases:
     7E80462012751
     7E8076201CA00000F38
     7E80462067C5A
+- expected_values:
+    TP: 12.15686
+  response: |-
+    7E80341111F
+    7E80562019E03A5
+    7E8046203D666
+    7E804620227C3
+    7E80462012745
+    7E80462067C0A
 - expected_values:
     TP: 12.15686
   response: |-
@@ -1484,16 +1526,6 @@ test_cases:
     7E80462022774
     7E8046201275F
     7E80462067CFA
-- expected_values:
-    TP: 12.54902
-  response: |-
-    7E803411120
-    7E8056201D50670
-    7E80562019E03AB
-    7E8046203D637
-    7E804620227AA
-    7E80462012740
-    7E80462067C2D
 - expected_values:
     TP: 12.54902
   response: |-
@@ -1911,18 +1943,6 @@ test_cases:
     TP: 18.43137
   response: |-
     7E80341112F
-    7E80462011D91
-    7E80462012355
-    7E8056201D506F5
-    7E80562019E03AA
-    7E8046203D64C
-    7E80462022775
-    7E80462012754
-    7E80462067C54
-- expected_values:
-    TP: 18.43137
-  response: |-
-    7E80341112F
     7E80462012350
     7E8056201D5056F
     7E80562019E03AF
@@ -2073,6 +2093,15 @@ test_cases:
     7E80462022774
     7E80462012754
     7E80462067C54
+- expected_values:
+    TP: 20
+  response: |-
+    7E803411133
+    7E80562019E039F
+    7E8046203D63A
+    7E804620227C3
+    7E80462012745
+    7E80462067C40
 - expected_values:
     TP: 20.39216
   response: |-
@@ -2676,6 +2705,18 @@ test_cases:
     7E80462012759
     7E8076201CA00010020
     7E80462067C36
+- expected_values:
+    TP: 43.92157
+  response: |-
+    7E803411170
+    7E80462011DA4
+    7E8046201235B
+    7E8056201D509A3
+    7E80562019E039D
+    7E8046203D631
+    7E804620227C3
+    7E80462012746
+    7E80462067C40
 - expected_values:
     TP: 44.31373
   response: |-
