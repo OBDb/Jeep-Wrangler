@@ -72,16 +72,6 @@ test_cases:
     7E8046201274A
     7E80462067C13
 - expected_values:
-    RPM: 669
-  response: |-
-    7E804410C0A74
-    7E8056201D5029C
-    7E80562019E0396
-    7E8046203D600
-    7E80462022792
-    7E80462012742
-    7E80462067C1B
-- expected_values:
     RPM: 671
   response: |-
     7E804410C0A7C
@@ -102,6 +92,16 @@ test_cases:
     7E804620227C3
     7E80462012745
     7E80462067C05
+- expected_values:
+    RPM: 672
+  response: |-
+    7E804410C0A80
+    7E8056201D502A1
+    7E80562019E0393
+    7E8046203D600
+    7E804620227BC
+    7E80462012744
+    7E80462067C15
 - expected_values:
     RPM: 673
   response: |-
@@ -180,6 +180,17 @@ test_cases:
     7E80462022794
     7E80462012742
     7E80462067C17
+- expected_values:
+    RPM: 680
+  response: |-
+    7E804410C0AA0
+    7E8046201237B
+    7E8056201D502A3
+    7E80562019E038C
+    7E8046203D600
+    7E804620227BC
+    7E80462012744
+    7E80462067C16
 - expected_values:
     RPM: 680
   response: |-
@@ -478,6 +489,17 @@ test_cases:
     7E80562019E039A
     7E8046203D618
 - expected_values:
+    RPM: 1051
+  response: |-
+    7E804410C106C
+    7E80462012384
+    7E8056201D50431
+    7E80562019E0390
+    7E8046203D600
+    7E804620227BD
+    7E80462012744
+    7E80462067C11
+- expected_values:
     RPM: 1068
   response: |-
     7E804410C10B0
@@ -562,17 +584,6 @@ test_cases:
     7E8076201CA00003629
     7E80462067C46
 - expected_values:
-    RPM: 1282
-  response: |-
-    7E804410C1408
-    7E8046201234C
-    7E8056201D50504
-    7E80562019E03AB
-    7E8046203D63C
-    7E8046202277F
-    7E80462012741
-    7E80462067C4F
-- expected_values:
     RPM: 1303
   response: |-
     7E804410C145C
@@ -633,6 +644,15 @@ test_cases:
     7E80462022780
     7E80462012741
     7E80462067CF6
+- expected_values:
+    RPM: 1344
+  response: |-
+    7E804410C1500
+    7E80562019E0399
+    7E8046203D62E
+    7E804620227BB
+    7E80462012747
+    7E80462067C37
 - expected_values:
     RPM: 1375
   response: |-
@@ -748,6 +768,17 @@ test_cases:
     7E8076201CA00006FA3
     7E80462067C45
 - expected_values:
+    RPM: 1545
+  response: |-
+    7E804410C1824
+    7E8046201235A
+    7E8056201D50600
+    7E80562019E03A3
+    7E8046203D640
+    7E804620227B9
+    7E80462012746
+    7E80462067C47
+- expected_values:
     RPM: 1558
   response: |-
     7E804410C1858
@@ -845,17 +876,6 @@ test_cases:
     7E8076201CA000017FE
     7E80462067C0A
 - expected_values:
-    RPM: 1789
-  response: |-
-    7E804410C1BF4
-    7E80462012358
-    7E8056201D506FA
-    7E80562019E03B1
-    7E8046203D65F
-    7E8046202277C
-    7E8046201274B
-    7E80462067C30
-- expected_values:
     RPM: 1823
   response: |-
     7E804410C1C7C
@@ -872,6 +892,18 @@ test_cases:
     7E8046201273C
     7E8076201CA00008A42
     7E80462067C44
+- expected_values:
+    RPM: 1905
+  response: |-
+    7E804410C1DC4
+    7E80462011DA6
+    7E80462012358
+    7E8056201D5077B
+    7E80562019E039F
+    7E8046203D63C
+    7E804620227B6
+    7E80462012744
+    7E80462067C52
 - expected_values:
     RPM: 1914
   response: |-
@@ -1052,18 +1084,6 @@ test_cases:
     7E8046201273C
     7E8076201CA0000DB7E
     7E80462067C36
-- expected_values:
-    RPM: 2248
-  response: |-
-    7E804410C2320
-    7E80462011D8B
-    7E80462012349
-    7E8056201D508CE
-    7E80562019E03AA
-    7E8046203D648
-    7E804620227AA
-    7E80462012740
-    7E80462067C4A
 - expected_values:
     RPM: 2268
   response: |-
