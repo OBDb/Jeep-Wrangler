@@ -2069,16 +2069,6 @@ test_cases:
     7E8076201CA00006BC3
     7E80462067C29
 - expected_values:
-    TP: 19.60784
-  response: |-
-    7E803411132
-    7E8056201D50492
-    7E80562019E03B8
-    7E8046203D633
-    7E80462022783
-    7E80462012745
-    7E80462067C37
-- expected_values:
     TP: 20
   response: |-
     7E803411133
@@ -2147,6 +2137,18 @@ test_cases:
     7E8046201274D
     7E8076201CA000088F5
     7E80462067C38
+- expected_values:
+    TP: 21.17647
+  response: |-
+    7E803411136
+    7E80462011DA0
+    7E80462012347
+    7E8056201D506CE
+    7E80562019E03B8
+    7E8046203D65B
+    7E804620227C3
+    7E80462012740
+    7E80462067C49
 - expected_values:
     TP: 21.17647
   response: |-
@@ -2237,6 +2239,15 @@ test_cases:
     TP: 22.7451
   response: |-
     7E80341113A
+    7E80562019E03B3
+    7E8046203D65F
+    7E804620227C1
+    7E80462012740
+    7E80462067C4A
+- expected_values:
+    TP: 22.7451
+  response: |-
+    7E80341113A
     7E8056201D507EF
     7E80562019E03AF
     7E8046203D66F
@@ -2248,15 +2259,6 @@ test_cases:
     7E8056201D507D9
     7E80562019E039D
     7E8046203D66D
-- expected_values:
-    TP: 23.13725
-  response: |-
-    7E80341113B
-    7E80562019E03AE
-    7E8046203D648
-    7E804620227AA
-    7E80462012740
-    7E80462067C49
 - expected_values:
     TP: 23.52941
   response: |-
@@ -2426,6 +2428,16 @@ test_cases:
     7E803411147
     7E8076201CA0000BF88
     7E80462067C44
+- expected_values:
+    TP: 28.62745
+  response: |-
+    7E803411149
+    7E8056201D50A14
+    7E80562019E03BB
+    7E8046203D627
+    7E804620227C3
+    7E80462012740
+    7E80462067C0C
 - expected_values:
     TP: 29.41176
   response: |-
@@ -2899,6 +2911,18 @@ test_cases:
     7E80462012740
     7E8076201CA000040B0
     7E80462067C45
+- expected_values:
+    TP: 12.54902
+  response: |-
+    7E80462011DA4
+    7E803411120
+    7E80462012345
+    7E8056201D506E1
+    7E80562019E03BB
+    7E8046203D661
+    7E804620227C3
+    7E80462012740
+    7E80462067C54
 - expected_values:
     TP: 11.76471
   response: |-
