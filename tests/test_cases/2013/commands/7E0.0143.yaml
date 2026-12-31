@@ -760,9 +760,6 @@ test_cases:
     7E80462012744
     7E80462067C2A
 - expected_values:
-    LOAD_ABS: 85.4902
-  response: 7E804414300DA
-- expected_values:
     LOAD_ABS: 85.88235
   response: |-
     7E804414300DB
@@ -774,6 +771,9 @@ test_cases:
     7E80462022773
     7E80462012745
     7E80462067C23
+- expected_values:
+    LOAD_ABS: 87.05882
+  response: 7E804414300DE
 - expected_values:
     LOAD_ABS: 89.41176
   response: |-
