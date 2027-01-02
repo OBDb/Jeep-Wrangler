@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221247|f=2018-;-2006
 test_cases:
 - expected_values:
+    WRANGLER_THROTTLE_INLET_P: 101.75
+  response: 7E8056212473F98
+- expected_values:
     WRANGLER_THROTTLE_INLET_P: 101.95
   response: 7E8056212473FB8
 - expected_values:
@@ -9,3 +12,6 @@ test_cases:
 - expected_values:
     WRANGLER_THROTTLE_INLET_P: 106.95
   response: 7E80562124742D8
+- expected_values:
+    WRANGLER_THROTTLE_INLET_P: 114.74375
+  response: 7E80562124747B7

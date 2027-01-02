@@ -1,8 +1,14 @@
 command_id: 7E0.7E8.2212C9|f=2018-;-2006
 test_cases:
 - expected_values:
+    WRANGLER_LOW_SIDE_ECT: 29
+  response: 7E8046212C95D
+- expected_values:
     WRANGLER_LOW_SIDE_ECT: 31
   response: 7E8046212C95F
+- expected_values:
+    WRANGLER_LOW_SIDE_ECT: 43
+  response: 7E8046212C96B
 - expected_values:
     WRANGLER_LOW_SIDE_ECT: 48
   response: 7E8046212C970

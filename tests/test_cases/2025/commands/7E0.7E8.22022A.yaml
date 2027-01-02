@@ -10,5 +10,11 @@ test_cases:
     WRANGLER_EOP: 19.72
   response: 7E80462022A22
 - expected_values:
+    WRANGLER_EOP: 20.3
+  response: 7E80462022A23
+- expected_values:
+    WRANGLER_EOP: 21.46
+  response: 7E80462022A25
+- expected_values:
     WRANGLER_EOP: 22.04
   response: 7E80462022A26
