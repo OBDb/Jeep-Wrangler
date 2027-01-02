@@ -13,6 +13,9 @@ test_cases:
     WRANGLER_AC_HIGH_SIDE_P: 742
   response: '7E80462032935'
 - expected_values:
+    WRANGLER_AC_HIGH_SIDE_P: 1092
+  response: 7E8046203294E
+- expected_values:
     WRANGLER_AC_HIGH_SIDE_P: 1316
   response: 7E8046203295E
 - expected_values:
@@ -21,3 +24,6 @@ test_cases:
 - expected_values:
     WRANGLER_AC_HIGH_SIDE_P: 1540
   response: 7E8046203296E
+- expected_values:
+    WRANGLER_AC_HIGH_SIDE_P: 2408
+  response: 7E804620329AC

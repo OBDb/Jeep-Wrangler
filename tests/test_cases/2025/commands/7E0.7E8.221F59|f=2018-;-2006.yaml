@@ -4,6 +4,12 @@ test_cases:
     WRANGLER_WASTEGATE_POS_SENS: 1.13704
   response: 7E805621F5900E9
 - expected_values:
+    WRANGLER_WASTEGATE_POS_SENS: 1.18584
+  response: 7E805621F5900F3
+- expected_values:
+    WRANGLER_WASTEGATE_POS_SENS: 1.81048
+  response: 7E805621F590173
+- expected_values:
     WRANGLER_WASTEGATE_POS_SENS: 2.84016
   response: 7E805621F590246
 - expected_values:

@@ -7,5 +7,8 @@ test_cases:
     WRANGLER_LOW_T_CHG_AIR_CLT: 5784
   response: 7E8056215D41698
 - expected_values:
+    WRANGLER_LOW_T_CHG_AIR_CLT: 5976
+  response: 7E8056215D41758
+- expected_values:
     WRANGLER_LOW_T_CHG_AIR_CLT: 6096
   response: 7E8056215D417D0

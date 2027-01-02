@@ -7,6 +7,9 @@ test_cases:
     WRANGLER_FUEL_MASS_CYL_1: 8.89062
   response: '7E8056202550239'
 - expected_values:
+    WRANGLER_FUEL_MASS_CYL_1: 10.54688
+  response: 7E80562025502A3
+- expected_values:
     WRANGLER_FUEL_MASS_CYL_1: 13.3125
   response: '7E8056202550354'
 - expected_values:
@@ -15,6 +18,9 @@ test_cases:
 - expected_values:
     WRANGLER_FUEL_MASS_CYL_1: 29.1875
   response: 7E805620255074C
+- expected_values:
+    WRANGLER_FUEL_MASS_CYL_1: 33.25
+  response: '7E8056202550850'
 - expected_values:
     WRANGLER_FUEL_MASS_CYL_1: 57.3125
   response: 7E8056202550E54

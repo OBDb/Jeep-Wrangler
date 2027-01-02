@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22012B
 test_cases:
 - expected_values:
+    WRANGLER_CAT_MODEL_T: 398
+  response: 7E80562012B018E
+- expected_values:
     WRANGLER_CAT_MODEL_T: 471
   response: 7E80562012B01D7
 - expected_values:
@@ -9,6 +12,9 @@ test_cases:
 - expected_values:
     WRANGLER_CAT_MODEL_T: 542
   response: 7E80562012B021E
+- expected_values:
+    WRANGLER_CAT_MODEL_T: 552
+  response: 7E80562012B0228
 - expected_values:
     WRANGLER_CAT_MODEL_T: 556
   response: 7E80562012B022C
